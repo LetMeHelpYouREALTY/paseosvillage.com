@@ -127,9 +127,9 @@ const faqs: Faq[] = [
       "Dr. Jan Duffy, REALTOR®, Nevada license S.0197614.LLC, with Berkshire Hathaway HomeServices Nevada Properties.",
   },
   {
-    question: "What is the office address?",
+    question: "How do you set a time to meet?",
     answer:
-      "8850 W Sunset Road Suite 200, Las Vegas, NV 89148, from the BHHS.com profile retrieved October 17, 2026. Confirm it against the Google Business Profile before you rely on the pin.",
+      "Call, use the contact form, or book a call online. Dr. Jan Duffy is with Berkshire Hathaway HomeServices Nevada Properties, license S.0197614.LLC.",
   },
   {
     question: "What phone number should you call?",

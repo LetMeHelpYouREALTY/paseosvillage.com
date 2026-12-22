@@ -4,7 +4,6 @@ import {
   AGENT_NAME,
   BROKERAGE,
   LICENSE,
-  OFFICE_ADDRESS,
   SITE_PHONE,
 } from "@/lib/site";
 
@@ -31,7 +30,7 @@ export default function Footer() {
             <p className="font-display text-4xl text-sand">The Paseos</p>
             <p className="mt-4 max-w-xl text-sand">
               {AGENT_NAME}, {AGENT_CREDENTIAL} · Nevada License {LICENSE} · {BROKERAGE} ·{" "}
-              {OFFICE_ADDRESS} · {SITE_PHONE}
+              {SITE_PHONE}
             </p>
             <dl className="mt-4 max-w-xl text-sm text-sand">
               <div className="grid grid-cols-[8rem_1fr] gap-2 py-1">
@@ -45,10 +44,6 @@ export default function Footer() {
               <div className="grid grid-cols-[8rem_1fr] gap-2 py-1">
                 <dt>Brokerage</dt>
                 <dd>{BROKERAGE}</dd>
-              </div>
-              <div className="grid grid-cols-[8rem_1fr] gap-2 py-1">
-                <dt>Address</dt>
-                <dd>{OFFICE_ADDRESS}</dd>
               </div>
               <div className="grid grid-cols-[8rem_1fr] gap-2 py-1">
                 <dt>Phone</dt>

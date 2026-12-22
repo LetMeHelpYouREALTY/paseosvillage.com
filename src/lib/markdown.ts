@@ -8,7 +8,6 @@ import {
   AGENT_NAME,
   BROKERAGE,
   LICENSE,
-  OFFICE_ADDRESS,
   SITE_PHONE,
   siteOrigin,
 } from "./site";
@@ -98,7 +97,7 @@ export function articleMarkdown(article: Article, origin = siteOrigin()): string
     ...article.faqs.flatMap((faq) => [`### ${faq.question}`, "", faq.answer, ""]),
     `TODO-EXPERT: Dr. Jan Duffy will write a firsthand detail for ${article.h1} before launch. This block stays blank until she writes it.`,
     "",
-    `${AGENT_NAME}, ${AGENT_CREDENTIAL} · Nevada License ${LICENSE} · ${BROKERAGE} · ${OFFICE_ADDRESS} · ${SITE_PHONE}`,
+    `${AGENT_NAME}, ${AGENT_CREDENTIAL} · Nevada License ${LICENSE} · ${BROKERAGE} · ${SITE_PHONE}`,
     "",
     "Equal Housing Opportunity",
     "",

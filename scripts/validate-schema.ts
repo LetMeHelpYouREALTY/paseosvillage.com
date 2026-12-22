@@ -63,7 +63,7 @@ function checkGraph(path: string, graph: unknown) {
     need(typeof node.name === "string", `${path} agent name`);
     need(typeof node.telephone === "string" && node.telephone.length > 0, `${path} agent telephone`);
     const address = asRecord(node.address, `${path} address`);
-    need(Boolean(address && typeof address.streetAddress === "string"), `${path} street`);
+    need(Boolean(address && typeof address.addressLocality === "string"), `${path} locality`);
     const parent = asRecord(node.parentOrganization, `${path} parent`);
     need(Boolean(parent && typeof parent["@id"] === "string"), `${path} parent organization`);
   }

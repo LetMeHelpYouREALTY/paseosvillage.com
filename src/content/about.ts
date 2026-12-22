@@ -19,7 +19,7 @@ export const aboutArticle: Article = {
       heading: "What credentials are on the record?",
       answer: "The public record used here is the license number, the brokerage, and the BHHS profile.",
       paragraphs: [
-        "The BHHS.com profile retrieved October 17, 2026 lists Dr. Jan Duffy as a sales associate at Berkshire Hathaway HomeServices Nevada Properties, 8850 W Sunset Road Suite 200, Las Vegas, NV 89148. The bhhsnv.com profile lists the same license, S.0197614.LLC, at a Southwest office with a slightly shorter street line. One address is shown on this site. The other is a conflict to resolve against the Google Business Profile.",
+        "The BHHS.com profile retrieved October 17, 2026 lists Dr. Jan Duffy as a sales associate at Berkshire Hathaway HomeServices Nevada Properties. The bhhsnv.com profile lists the same license, S.0197614.LLC.",
         "Languages beyond English are not listed. A prior version of this website named additional languages. They come back only if the profile or Dr. Jan confirms them.",
         "Sales totals, years in the business, and awards are omitted. They are easy to overstate and they were not required to explain the license.",
       ],
@@ -36,11 +36,11 @@ export const aboutArticle: Article = {
     },
     {
       id: "office",
-      heading: "Where is the office, and when is it open?",
-      answer: "The published office is 8850 W Sunset Road Suite 200, Las Vegas, NV 89148. Hours are not listed yet.",
+      heading: "How do you meet her, and when?",
+      answer: "Call, send the form, or book a call online. Berkshire Hathaway HomeServices Nevada Properties, license S.0197614.LLC. Hours are not listed yet.",
       paragraphs: [
         "Hours stay off the page until the Google Business Profile hours are copied exactly. A guessed schedule would create a second, false NAP.",
-        "The map on this page pins the BHHS.com address. Treat the pin as provisional. Directions use that same string. The reviews button searches her name and brokerage until the profile URL is confirmed.",
+        "The reviews button searches her name and brokerage until the profile URL is confirmed.",
         "The phone in the header is the tracking number for this website. It is still the placeholder 702-XXX-XXXX. Do not substitute the office line into the header without changing the constant in one file.",
       ],
     },
@@ -57,7 +57,7 @@ export const aboutArticle: Article = {
     {
       question: "Where do you meet her?",
       answer:
-        "At 8850 W Sunset Road Suite 200, Las Vegas, NV 89148, once you confirm the pin, or at a Paseos listing she is showing. Use the contact form to set the time.",
+        "At a Paseos listing she is showing, or by phone. Use the contact form or book a call to set the time.",
     },
     {
       question: "Does she publish price estimates?",
@@ -74,7 +74,7 @@ export const contactArticle: Article = {
   h1: "Contact Dr. Jan Duffy in The Paseos, Summerlin",
   eyebrow: "One form, one number",
   answer:
-    "Contact Dr. Jan Duffy about The Paseos in Summerlin, Las Vegas, NV 89138, by the phone in the header or the form on this page. She is a REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, license S.0197614.LLC. The office address on file is 8850 W Sunset Road Suite 200, Las Vegas, NV 89148, pending a Google Business Profile match.",
+    "Contact Dr. Jan Duffy about The Paseos in Summerlin, Las Vegas, NV 89138, by the phone in the header or the form on this page. She is a REALTOR® with Berkshire Hathaway HomeServices Nevada Properties, license S.0197614.LLC. You can also book a call online to set a time that works for you.",
   factIds: ["agent-license", "zip"],
   measured: true,
   longform: false,
@@ -92,10 +92,10 @@ export const contactArticle: Article = {
     },
     {
       id: "visit",
-      heading: "Can you visit the office?",
-      answer: "The map shows the BHHS.com address. Call before you drive until hours are confirmed.",
+      heading: "Can you meet in person?",
+      answer: "Yes. Call or book a call first to set a time, since hours are not listed yet.",
       paragraphs: [
-        "Hours are unpublished. The directions link uses 8850 W Sunset Road Suite 200, Las Vegas, NV 89148. If the Google Business Profile uses a different suite, the map will be corrected before launch and the footer will change with it.",
+        "Hours are unpublished. Call or book a call before you plan a visit.",
         "Showings in The Paseos start from the listing appointment, not from a walk-in at the park. Tell the form which neighborhood you want to see.",
       ],
     },
