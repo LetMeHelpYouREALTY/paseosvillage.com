@@ -93,7 +93,7 @@ export function agentNode(origin: string): JsonLd {
     "@id": `${origin}/#agent`,
     name: `${AGENT_NAME}, ${AGENT_CREDENTIAL}`,
     url: origin,
-    telephone: SITE_PHONE,
+    ...(SITE_PHONE ? { telephone: SITE_PHONE } : {}),
     image: `${origin}/icon`,
     address: {
       "@type": "PostalAddress",

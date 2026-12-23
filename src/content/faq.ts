@@ -134,7 +134,7 @@ const faqs: Faq[] = [
   {
     question: "What phone number should you call?",
     answer:
-      "Use the number printed in the header. It is a tracking-line placeholder, 702-XXX-XXXX, until this site’s own number is assigned.",
+      "This site does not list its own phone number yet. Use the contact form or book a call online.",
   },
   {
     question: "Is The Vistas the same village?",

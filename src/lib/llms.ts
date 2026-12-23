@@ -40,7 +40,7 @@ export function llmsText(origin = siteOrigin()): string {
     "",
     `> A guide to The Paseos, a Summerlin village in Las Vegas, NV 89138, published by ${AGENT_NAME}, ${AGENT_CREDENTIAL}, Nevada license ${LICENSE}, ${BROKERAGE}. Each fact below lists its source and date.`,
     "",
-    `Updated ${latest}. ${BROKERAGE} · License ${LICENSE}. Phone: ${SITE_PHONE}.`,
+    `Updated ${latest}. ${BROKERAGE} · License ${LICENSE}.${SITE_PHONE ? ` Phone: ${SITE_PHONE}.` : ""}`,
     "",
     "Sourced facts:",
     "",

@@ -16,8 +16,8 @@ export function markdownPath(path: string): string {
   return path === "/" ? "/index.md" : `${path}.md`;
 }
 
-function sourceText(source: string, sourceUrl: string): string {
-  return sourceUrl.startsWith("http") ? source : `${source} (${sourceUrl})`;
+function sourceText(source: string): string {
+  return source;
 }
 
 function factsBlock(ids: string[]): string[] {
@@ -25,7 +25,7 @@ function factsBlock(ids: string[]): string[] {
   if (rows.length === 0) return [];
   const lines = ["## Key facts", ""];
   for (const row of rows) {
-    lines.push(row.label, "", String(row.value), "", sourceText(row.source, row.sourceUrl), "", formatAsOf(row.asOf), "");
+    lines.push(row.label, "", String(row.value), "", sourceText(row.source), "", formatAsOf(row.asOf), "");
   }
   return lines;
 }
@@ -95,9 +95,7 @@ export function articleMarkdown(article: Article, origin = siteOrigin()): string
     "## Questions about this page",
     "",
     ...article.faqs.flatMap((faq) => [`### ${faq.question}`, "", faq.answer, ""]),
-    `TODO-EXPERT: Dr. Jan Duffy will write a firsthand detail for ${article.h1} before launch. This block stays blank until she writes it.`,
-    "",
-    `${AGENT_NAME}, ${AGENT_CREDENTIAL} · Nevada License ${LICENSE} · ${BROKERAGE} · ${SITE_PHONE}`,
+    `${AGENT_NAME}, ${AGENT_CREDENTIAL} · Nevada License ${LICENSE} · ${BROKERAGE}${SITE_PHONE ? ` · ${SITE_PHONE}` : ""}`,
     "",
     "Equal Housing Opportunity",
     "",

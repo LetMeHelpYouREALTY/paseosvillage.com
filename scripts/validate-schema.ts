@@ -61,7 +61,11 @@ function checkGraph(path: string, graph: unknown) {
 
   if (types.includes("RealEstateAgent")) {
     need(typeof node.name === "string", `${path} agent name`);
-    need(typeof node.telephone === "string" && node.telephone.length > 0, `${path} agent telephone`);
+    // telephone is optional (no number assigned yet), but never an empty string
+    need(
+      node.telephone === undefined || (typeof node.telephone === "string" && node.telephone.length > 0),
+      `${path} agent telephone`,
+    );
     const address = asRecord(node.address, `${path} address`);
     need(Boolean(address && typeof address.addressLocality === "string"), `${path} locality`);
     const parent = asRecord(node.parentOrganization, `${path} parent`);

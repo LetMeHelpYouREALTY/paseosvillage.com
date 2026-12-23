@@ -25,9 +25,7 @@ export function FactsTable({ ids }: { ids: string[] }) {
                 {row.sourceUrl.startsWith("http") ? (
                   <a href={row.sourceUrl}>{row.source}</a>
                 ) : (
-                  <span>
-                    {row.source} ({row.sourceUrl})
-                  </span>
+                  <span>{row.source}</span>
                 )}
               </td>
               <td>{formatAsOf(row.asOf)}</td>

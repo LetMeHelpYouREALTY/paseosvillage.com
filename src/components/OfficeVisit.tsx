@@ -16,7 +16,6 @@ export function OfficeVisit() {
           <p className="eyebrow">Brokerage</p>
           <h2 className="mt-3">Call or book a call</h2>
           <p className="mt-4">{BROKER_LICENSE_LINE}</p>
-          <p>Hours: TODO-VERIFY against the Google Business Profile before launch.</p>
           <div className="mt-6 flex flex-wrap gap-3">
             <TrackedCall className="btn">Call {SITE_PHONE}</TrackedCall>
             <a className="btn btn-ghost" href={BOOK_CALL_URL} target="_blank" rel="noopener">

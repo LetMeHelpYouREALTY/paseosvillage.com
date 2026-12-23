@@ -29,8 +29,8 @@ export default function Footer() {
           <div>
             <p className="font-display text-4xl text-sand">The Paseos</p>
             <p className="mt-4 max-w-xl text-sand">
-              {AGENT_NAME}, {AGENT_CREDENTIAL} · Nevada License {LICENSE} · {BROKERAGE} ·{" "}
-              {SITE_PHONE}
+              {AGENT_NAME}, {AGENT_CREDENTIAL} · Nevada License {LICENSE} · {BROKERAGE}
+              {SITE_PHONE ? ` · ${SITE_PHONE}` : null}
             </p>
             <dl className="mt-4 max-w-xl text-sm text-sand">
               <div className="grid grid-cols-[8rem_1fr] gap-2 py-1">
@@ -45,12 +45,13 @@ export default function Footer() {
                 <dt>Brokerage</dt>
                 <dd>{BROKERAGE}</dd>
               </div>
-              <div className="grid grid-cols-[8rem_1fr] gap-2 py-1">
-                <dt>Phone</dt>
-                <dd>{SITE_PHONE}</dd>
-              </div>
+              {SITE_PHONE ? (
+                <div className="grid grid-cols-[8rem_1fr] gap-2 py-1">
+                  <dt>Phone</dt>
+                  <dd>{SITE_PHONE}</dd>
+                </div>
+              ) : null}
             </dl>
-            <p className="mt-4 text-sand">Hours: TODO-VERIFY against the Google Business Profile.</p>
             <div className="mt-6 flex items-center gap-3 text-sand">
               <svg width="36" height="36" viewBox="0 0 64 64" aria-hidden="true">
                 <rect x="4" y="4" width="56" height="56" fill="none" stroke="currentColor" strokeWidth="3" />
@@ -70,8 +71,7 @@ export default function Footer() {
         </div>
         <hr className="rule my-8" />
         <p className="text-sm text-sand">
-          IDX / MLS disclaimer: TODO-VERIFY brokerage listing disclaimer before launch. Listing
-          information is not guaranteed. Confirm details with the listing brokerage.
+          IDX / MLS disclaimer: Listing information is not guaranteed. Confirm details with the listing brokerage.
         </p>
       </div>
     </footer>

@@ -8,7 +8,7 @@ export const aboutArticle: Article = {
   h1: "Dr. Jan Duffy and The Paseos, Summerlin",
   eyebrow: "Nevada license S.0197614.LLC",
   answer:
-    "Dr. Jan Duffy is a REALTOR® with Berkshire Hathaway HomeServices Nevada Properties. Her Nevada license is S.0197614.LLC. This site is her guide to The Paseos, a Summerlin village in Las Vegas, NV 89138. The office line on the BHHS.com profile is 8850 W Sunset Road Suite 200, Las Vegas, NV 89148. Match it to the Google Business Profile before launch.",
+    "Dr. Jan Duffy is a REALTOR® with Berkshire Hathaway HomeServices Nevada Properties. Her Nevada license is S.0197614.LLC. This site is her guide to The Paseos, a Summerlin village in Las Vegas, NV 89138. The office line on the BHHS.com profile is 8850 W Sunset Road Suite 200, Las Vegas, NV 89148.",
   factIds: ["agent-license", "zip"],
   measured: true,
   longform: false,
@@ -39,9 +39,9 @@ export const aboutArticle: Article = {
       heading: "How do you meet her, and when?",
       answer: "Call, send the form, or book a call online. Berkshire Hathaway HomeServices Nevada Properties, license S.0197614.LLC. Hours are not listed yet.",
       paragraphs: [
-        "Hours stay off the page until the Google Business Profile hours are copied exactly. A guessed schedule would create a second, false NAP.",
+        "Hours are not listed on this page yet. A guessed schedule would be wrong.",
         "The reviews button searches her name and brokerage until the profile URL is confirmed.",
-        "The phone in the header is the tracking number for this website. It is still the placeholder 702-XXX-XXXX. Do not substitute the office line into the header without changing the constant in one file.",
+        "This site does not list its own phone number yet. Use the form or book a call online.",
       ],
     },
   ],
@@ -107,9 +107,9 @@ export const contactArticle: Article = {
         "Yes, when FUB_API_KEY is set on the server. The event source is PaseosSite. The form does not use a third-party form embed.",
     },
     {
-      question: "What if the phone number still shows letters?",
+      question: "Is there a phone number for this site?",
       answer:
-        "The tracking number is not assigned yet. The placeholder is 702-XXX-XXXX. It will be replaced in one constant.",
+        "Not yet. Use the form or book a call online.",
     },
     {
       question: "Which pages have the form?",

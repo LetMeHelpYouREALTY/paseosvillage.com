@@ -10,6 +10,8 @@ export function TrackedCall({
   className?: string;
   children: React.ReactNode;
 }) {
+  // No phone number for this site yet: show no call link.
+  if (!SITE_PHONE_TEL) return null;
   return (
     <a
       className={className}

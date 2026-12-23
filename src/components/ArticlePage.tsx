@@ -1,18 +1,16 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { ExpertNote } from "@/components/ExpertNote";
 import { FactsTable } from "@/components/FactsTable";
 import { FaqList } from "@/components/FaqList";
 import JsonLd from "@/components/JsonLd";
 import { LeadForm } from "@/components/LeadForm";
 import { OfficeVisit } from "@/components/OfficeVisit";
-import { PhotoSlot } from "@/components/PhotoSlot";
 import { TrackedCall } from "@/components/TrackedCall";
 import type { Article } from "@/content/types";
 import { crumbsFor } from "@/lib/breadcrumbs";
 import { articleUpdated, formatDay } from "@/lib/dates";
 import { pageGraphs } from "@/lib/schema";
-import { AGENT_NAME, SITE_PHONE } from "@/lib/site";
+import { AGENT_NAME, BOOK_CALL_URL, SITE_PHONE } from "@/lib/site";
 
 const sharedLinks = [
   { href: "/", label: "The Paseos in Summerlin" },
@@ -67,11 +65,6 @@ export function ArticlePage({
             </p>
           </div>
         </header>
-        <div className="shell pb-8">
-          <PhotoSlot
-            label={`Streetscape in The Paseos, Summerlin, Las Vegas 89138, for ${article.h1}`}
-          />
-        </div>
         <section className="section pt-0" data-reveal>
           <div className="shell">
             <FactsTable ids={article.factIds} />
@@ -90,9 +83,6 @@ export function ArticlePage({
           </section>
         ))}
         {children}
-        <div className="shell pb-4">
-          <ExpertNote page={article.h1} />
-        </div>
         <FaqList faqs={article.faqs} />
         <section className="section" data-reveal>
           <div className="shell">
@@ -111,8 +101,19 @@ export function ArticlePage({
             {article.cta === "call" && !showOffice ? (
               <>
                 <h2>Talk with Dr. Jan</h2>
-                <p className="mt-4 max-w-xl">One next step: call the tracking line for this site.</p>
-                <TrackedCall className="btn mt-4">Call {SITE_PHONE}</TrackedCall>
+                {SITE_PHONE ? (
+                  <>
+                    <p className="mt-4 max-w-xl">One next step: call the tracking line for this site.</p>
+                    <TrackedCall className="btn mt-4">Call {SITE_PHONE}</TrackedCall>
+                  </>
+                ) : (
+                  <>
+                    <p className="mt-4 max-w-xl">One next step: book a call.</p>
+                    <a className="btn mt-4" href={BOOK_CALL_URL} target="_blank" rel="noopener">
+                      Book a call
+                    </a>
+                  </>
+                )}
               </>
             ) : null}
             {article.cta === "search" && article.path !== "/homes-for-sale" ? (
